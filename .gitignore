@@ -1,0 +1,14 @@
+.gradle
+build
+bin/
+.idea/
+.vscode/
+.project
+.settings/
+.classpath
+nbactions.xml
+nb-configuration.xml
+nbproject/
+*.class
+gradle.properties
+run-local.bat
